@@ -1,0 +1,142 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  z-index: 1;
+  width: 100%;
+  background: white;
+}
+
+.airt-header {
+  color: black;
+  background-color: #feea0f;
+  padding: 14px;
+  font-weight: 500;
+  font-size: 26px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+}
+
+.accueil {
+  color: black;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.billetterie {
+  background-color: black;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+}
+
+nav {
+  display: none;
+}
+
+.mobile-svg {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30%;
+}
+
+.video {
+  position: relative;
+}
+
+video {
+  height: 100vh;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+}
+
+.text {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  padding: 141px 48px 48px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: #000000ab;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 30px;
+  color: white;
+}
+
+h2 {
+  color: white;
+  font-weight: 400;
+  font-size: 30px;
+  font-family: "Permanent Marker", cursive;
+}
+
+.title-desc {
+  color: white;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.decouvrir {
+  border: none;
+  background-color: black;
+  color: white;
+  padding: 13px;
+  width: 300px;
+}
+
+@media screen and (width > 375px) {
+  .mobile-svg {
+    display: none;
+  }
+
+  nav {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 40px;
+  }
+
+  .airt-header {
+    width: 25%;
+  }
+}
+
+@media screen and (width > 768px) {
+  .mobile-svg {
+    display: none;
+  }
+
+  nav {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 40px;
+  }
+
+  .accueil {
+    text-decoration: underline 1px;
+  }
+
+  .airt-header {
+    width: 15%;
+  }
+}
