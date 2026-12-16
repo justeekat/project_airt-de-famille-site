@@ -1,7 +1,7 @@
 header {
   display: flex;
   justify-content: space-between;
-  position: fixed;
+  position: sticky;
   z-index: 1;
   width: 100%;
   background: white;
@@ -110,7 +110,295 @@ h2 {
 }
 
 .damier {
-  border: black dashed 18px;
+  border: black dashed 16px;
+}
+
+.preparez {
+  background-color: #feea0f;
+  padding: 20px;
+  padding-bottom: 40px;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.preparez-infos {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.infos-top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.preparez-top {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.title-prep {
+  font-weight: 900;
+  font-size: 40px;
+}
+
+.date {
+  font-weight: 700;
+  font-size: 15px;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background-color: black;
+  width: max-content;
+  padding: 12px;
+  color: white;
+  transform: rotate(-2deg);
+}
+
+.date-other {
+  display: none;
+}
+
+.horaires {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.horaires-title {
+  font-weight: 400;
+  font-size: 30px;
+  font-family: "Permanent Marker", cursive;
+}
+
+.horaires-dec {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.horaires-dec-20 {
+  font-weight: 800;
+  font-size: 18px;
+  width: max-content;
+  padding: 10px;
+  border-bottom: 3px solid black;
+  border-right: 3px solid black;
+}
+
+.horaires-vac {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.horaires-vac-nol {
+  font-weight: 800;
+  font-size: 18px;
+  width: max-content;
+  padding: 10px;
+  background-color: #3fab6d;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  color: white;
+}
+
+table {
+  width: 100%;
+}
+
+tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+tr {
+  display: flex;
+  justify-content: space-between;
+}
+
+td {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.infos {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.infos-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: white;
+  background-color: black;
+  width: max-content;
+  padding: 13px;
+}
+
+.reserver {
+  border: none;
+  background-color: black;
+  width: max-content;
+  padding: 13px;
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.agenda {
+  background-color: #66c4ec;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  min-height: 100vh;
+}
+
+.cloud {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 80px;
+  align-items: end;
+}
+
+.right-cloud {
+  align-self: self-start;
+}
+
+.agenda-title {
+  font-weight: 400;
+  font-size: 38px;
+  font-family: "Permanent Marker", cursive;
+  justify-self: center;
+}
+
+.agenda-desc {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.grid {
+  display: grid;
+  grid-template-areas:
+    "jeunesse jeunesse"
+    "initiation initiation"
+    "drink drink"
+    "flash flash"
+    "live-brunchs live-brunchs";
+  gap: 12px;
+}
+
+.jeunesse {
+  grid-area: jeunesse;
+  background-color: #feea0f;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  width: max-content;
+  padding: 10px;
+  justify-self: center;
+}
+
+.initiation {
+  grid-area: initiation;
+  background-color: #3fab6d;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  color: white;
+  width: max-content;
+  padding: 10px;
+  justify-self: center;
+}
+
+.drink {
+  grid-area: drink;
+  background-color: #f5b1b8;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  width: max-content;
+  padding: 10px;
+  justify-self: center;
+}
+
+.flash {
+  grid-area: flash;
+  background-color: #4e366d;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  color: white;
+  width: max-content;
+  padding: 10px;
+  justify-self: center;
+}
+
+.live {
+  background-color: #f5b1b8;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  width: max-content;
+  padding: 10px;
+}
+
+.brunchs {
+  background-color: #eb5b5a;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  color: white;
+  width: max-content;
+  padding: 10px;
+}
+
+.live-brunchs {
+  grid-area: live-brunchs;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.live-hd {
+  grid-area: live;
+  display: none;
+  background-color: #f5b1b8;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  width: max-content;
+  padding: 10px;
+}
+
+.brunchs-hd {
+  grid-area: brunchs;
+  display: none;
+  background-color: #eb5b5a;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  font-weight: 800;
+  font-size: 17px;
+  color: white;
+  width: max-content;
+  padding: 10px;
+}
+
+.decouvrir {
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background-color: white;
+  width: max-content;
+  padding: 13px;
+  font-weight: 700;
+  font-size: 15px;
+  border: none;
+  color: black;
+  align-self: center;
 }
 
 @media screen and (width > 375px) {
@@ -131,6 +419,62 @@ h2 {
 
   .text {
     padding: 213px 48px 48px 48px;
+  }
+
+  .horaires {
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+  }
+
+  .horaires-vac {
+    width: 50%;
+  }
+
+  .horaires-dec {
+    width: 50%;
+  }
+
+  .date {
+    display: none;
+  }
+
+  .date-other {
+    display: block;
+    font-weight: 700;
+    font-size: 15px;
+    box-shadow: 5px 5px 0px 0px #00000059;
+    background-color: black;
+    width: max-content;
+    padding: 12px;
+    color: white;
+    transform: rotate(-2deg);
+  }
+
+  .live-brunchs {
+    display: none;
+  }
+
+  .live-hd {
+    grid-area: live;
+    display: block;
+    justify-self: center;
+  }
+
+  .brunchs-hd {
+    grid-area: brunchs;
+    display: block;
+    justify-self: center;
+  }
+
+  .grid {
+    width: 100%;
+    grid-template-areas:
+      "jeunesse initiation drink"
+      "flash live brunchs";
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
   }
 }
 
@@ -156,5 +500,53 @@ h2 {
 
   .text {
     padding: 213px 48px 48px 48px;
+  }
+
+  .preparez {
+    padding: 150px;
+  }
+
+  .preparez-top {
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+  }
+
+  .preparez-infos {
+    width: 40%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+  }
+
+  .date {
+    display: none;
+  }
+
+  .date-other {
+    display: block;
+    font-weight: 700;
+    font-size: 15px;
+    box-shadow: 5px 5px 0px 0px #00000059;
+    background-color: black;
+    width: max-content;
+    padding: 12px;
+    color: white;
+    transform: rotate(-2deg);
+  }
+
+  .infos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .reserver {
+    height: max-content;
+  }
+
+  .preparez-top {
+    display: flex;
   }
 }
