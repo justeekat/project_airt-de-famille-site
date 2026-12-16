@@ -49,6 +49,11 @@ nav {
   width: 30%;
 }
 
+.top-main {
+  min-height: 100vh;
+  position: relative;
+}
+
 .video {
   position: relative;
 }
@@ -61,6 +66,7 @@ video {
   bottom: 0;
   right: 0;
   left: 0;
+  width: 100%;
 }
 
 .text {
@@ -103,6 +109,10 @@ h2 {
   width: 300px;
 }
 
+.damier {
+  border: black dashed 18px;
+}
+
 @media screen and (width > 375px) {
   .mobile-svg {
     display: none;
@@ -117,6 +127,10 @@ h2 {
 
   .airt-header {
     width: 25%;
+  }
+
+  .text {
+    padding: 213px 48px 48px 48px;
   }
 }
 
@@ -138,5 +152,9 @@ h2 {
 
   .airt-header {
     width: 15%;
+  }
+
+  .text {
+    padding: 213px 48px 48px 48px;
   }
 }
