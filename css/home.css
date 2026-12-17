@@ -401,6 +401,280 @@ td {
   align-self: center;
 }
 
+.artistes {
+  background-color: #f5b1b8;
+  padding: 20px;
+  padding-top: 64px;
+  padding-bottom: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.artistes-title {
+  font-weight: 800;
+  font-size: 30px;
+}
+
+.table-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+  background-color: black;
+  width: 100%;
+  padding: 14px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+tbody {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "abys adventis"
+    "airgone also"
+    "favre mio"
+    "axelle bleg"
+    "boun capie"
+    "carasco cecilie"
+    "planche choper"
+    "jnt richard"
+    "fouapa mariotte"
+    "laurie gol3m"
+    "impackt angot"
+    "kairos lgn"
+    "ltd pouilhe"
+    "theory duquesne"
+    "mmm myet"
+    "neogroov badout"
+    "omg ortans"
+    "osru peso"
+    "pm piment"
+    "cailliat shab"
+    "convers spirale"
+    "toki wign";
+  gap: 0;
+}
+
+.abys {
+  grid-area: abys;
+}
+
+.adventis {
+  grid-area: adventis;
+}
+
+.airgone {
+  grid-area: airgone;
+}
+
+.also {
+  grid-area: also;
+}
+
+.favre {
+  grid-area: favre;
+}
+
+.mio {
+  grid-area: mio;
+}
+
+.axelle {
+  grid-area: axelle;
+}
+
+.bleg {
+  grid-area: bleg;
+}
+
+.boun {
+  grid-area: boun;
+}
+
+.capie {
+  grid-area: capie;
+}
+
+.carasco {
+  grid-area: carasco;
+}
+
+.cecilie {
+  grid-area: cecilie;
+}
+
+.planche {
+  grid-area: planche;
+}
+
+.choper {
+  grid-area: choper;
+}
+
+.jnt {
+  grid-area: jnt;
+}
+
+.richard {
+  grid-area: richard;
+}
+
+.fouapa {
+  grid-area: fouapa;
+}
+
+.mariotte {
+  grid-area: mariotte;
+}
+
+.laurie {
+  grid-area: laurie;
+}
+
+.gol3m {
+  grid-area: gol3m;
+}
+
+.impackt {
+  grid-area: impackt;
+}
+
+.angot {
+  grid-area: angot;
+}
+
+.kairos {
+  grid-area: kairos;
+}
+
+.lgn {
+  grid-area: lgn;
+}
+
+.ltd {
+  grid-area: ltd;
+}
+
+.pouilhe {
+  grid-area: pouilhe;
+}
+
+.theory {
+  grid-area: theory;
+}
+
+.duquesne {
+  grid-area: duquesne;
+}
+
+.mmm {
+  grid-area: mmm;
+}
+
+.myet {
+  grid-area: myet;
+}
+
+.neogroov {
+  grid-area: neogroov;
+}
+
+.badout {
+  grid-area: badout;
+}
+
+.omg {
+  grid-area: omg;
+}
+
+.ortans {
+  grid-area: ortans;
+}
+
+.osru {
+  grid-area: osru;
+}
+
+.peso {
+  grid-area: peso;
+}
+
+.pm {
+  grid-area: pm;
+}
+
+.piment {
+  grid-area: piment;
+}
+
+.cailliat {
+  grid-area: cailliat;
+}
+
+.shab {
+  grid-area: shab;
+}
+
+.convers {
+  grid-area: convers;
+}
+
+.spirale {
+  grid-area: spirale;
+}
+
+.toki {
+  grid-area: toki;
+}
+
+.wign {
+  grid-area: wign;
+}
+
+.red {
+  background-color: #eb5b5a;
+}
+
+.green {
+  background-color: #3fab6d;
+}
+
+.yellow {
+  background-color: #feea0f;
+}
+
+.background {
+  background-color: #f5b1b8;
+}
+
+.black {
+  background-color: black;
+  color: white;
+}
+
+.purple {
+  background-color: #4e366d;
+  color: white;
+}
+
+.white {
+  background-color: white;
+  color: black;
+}
+
+.tr-border {
+  border: 1px solid #000000;
+  width: 100%;
+}
+
+.font {
+  font-weight: 700;
+  font-size: 15px;
+}
+
 @media screen and (width > 375px) {
   .mobile-svg {
     display: none;
@@ -476,6 +750,28 @@ td {
     justify-content: center;
     align-items: center;
   }
+
+  tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+      "abys adventis airgone"
+      "also favre mio"
+      "axelle bleg boun"
+      "capie carasco cecilie"
+      "planche choper jnt"
+      "richard fouapa mariotte"
+      "laurie gol3m impackt"
+      "angot kairos lgn"
+      "ltd pouilhe theory"
+      "duquesne mmm myet"
+      "neogroov badout omg"
+      "ortans osru peso"
+      "pm piment cailliat"
+      "shab convers spirale"
+      "toki wign .";
+    gap: 0;
+  }
 }
 
 @media screen and (width > 768px) {
@@ -548,5 +844,45 @@ td {
 
   .preparez-top {
     display: flex;
+  }
+
+  .cloud {
+    width: 80%;
+    align-self: center;
+  }
+
+  .jeunesse {
+    margin-right: 40px;
+  }
+
+  .initiation {
+    margin-right: 40px;
+  }
+
+  .live-hd {
+    justify-self: center;
+    align-self: center;
+  }
+
+  .artistes {
+    justify-content: center;
+  }
+
+  tbody {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "abys adventis airgone also"
+      "favre mio axelle bleg"
+      "boun capie carasco cecilie"
+      "planche choper jnt richard"
+      "fouapa mariotte laurie gol3m"
+      "impackt angot kairos lgn"
+      "ltd pouilhe theory duquesne"
+      "mmm myet neogroov badout"
+      "omg ortans osru peso"
+      "pm piment cailliat shab"
+      "convers spirale toki wign";
+    gap: 0;
   }
 }
